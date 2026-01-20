@@ -1,0 +1,7 @@
+T:\MillimetreConverter\MillimetreConverter\obj\Debug\MillimetreConverter.csprojAssemblyReference.cache
+T:\MillimetreConverter\MillimetreConverter\obj\Debug\MillimetreConverter.csproj.CoreCompileInputs.cache
+T:\MillimetreConverter\MillimetreConverter\bin\Debug\MillimetreConverter.exe.config
+T:\MillimetreConverter\MillimetreConverter\bin\Debug\MillimetreConverter.exe
+T:\MillimetreConverter\MillimetreConverter\bin\Debug\MillimetreConverter.pdb
+T:\MillimetreConverter\MillimetreConverter\obj\Debug\MillimetreConverter.exe
+T:\MillimetreConverter\MillimetreConverter\obj\Debug\MillimetreConverter.pdb
